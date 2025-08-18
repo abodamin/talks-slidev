@@ -22,7 +22,7 @@ routerMode: hash
   Better Artificial Intelligence 
 </h1>
 
-Abdullah Alamin, Mobile Developer/AI, Solution Delivery
+Abdullah Alamin, Mobile Developer, Solution Delivery
 
 </div>
 
@@ -335,6 +335,8 @@ Local LLM on your machine -->
 
 - Curser rules cheat sheet
 
+> <h ref="https://cursor.directory/rules">https://cursor.directory/rules</h>
+
 - Think before coding
 
 - No yapping
@@ -450,6 +452,34 @@ layout: center
 
 
 ---
+layout: center
+---
+
+## Guess The Common
+
+---
+clicks: 9
+---
+
+<ul>
+  <li v-click="1" :class="$clicks === 8 ? 'opacity-40' : ''">Gmail</li>
+  <li v-click="2" :class="$clicks === 8 ? 'opacity-40' : ''">Google Maps</li>
+  <li v-click="3" :class="$clicks === 8 ? 'opacity-40' : ''">AWS (Amazon Web Services)</li>
+  <li v-click="4" :class="$clicks === 8 ? 'opacity-40' : ''">Slack</li>
+  <li v-click="5" :class="$clicks === 8 ? 'opacity-40' : ''">Twitter Hashtags</li>
+  <li v-click="6" :class="$clicks === 8 ? 'opacity-40' : ''">LinkedIn Endorsements</li>
+  <li v-click="7" :class="$clicks === 8 ? 'opacity-40' : ''">Facebook Chat and Like Button</li>
+  <li v-click="8" :class="$clicks === 8 ? 'opacity-40' : ''">Google Chat → Google Meet </li>
+</ul>
+
+<div v-click="9" mt-6 transition-all :class="$clicks < 8 ? 'opacity-0 scale-95' : 'opacity-100 scale-100'">
+  <div text-center text-xl font-bold>
+    All were internal side projects went popular
+  </div>
+</div>
+
+
+---
 
 <div flex>
   <div flex-1>
@@ -461,7 +491,7 @@ layout: center
   <div text="[14px]">
       Abdullah Alamin
       <br>
-      Mobile Developer/AI
+      Mobile Developer
       <br>
       Soltution Deliviry
   </div>
@@ -475,7 +505,7 @@ layout: center
       Slides built on top of <a href="https://sli.dev"><div inline-block mr-1 translate-y-0.8 i-logos:slidev />sli.dev</a>
     </div>
     <div self-end mt-16 translate-x-6>
-      <img src="/slide_qr.png" w-50 />
+      <img src="/mImages/my_qr_code.png" w-50 />
     </div>
   </div>
 </div>
@@ -487,5 +517,5 @@ layout: center
 </div>
 
 <!-- 
-
+https://cursor.directory/rules
  -->
