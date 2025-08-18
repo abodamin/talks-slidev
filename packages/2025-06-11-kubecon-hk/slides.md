@@ -60,7 +60,7 @@ glowSeed: 205
     <div flex flex-col gap-3>
       <div>
         <div text-sm font-medium>Privacy Policy</div>
-        <div text-xs opacity-70>ChatGPT, Gemini, Claude, will learn from your input</div>
+        <div text-xs opacity-70>ChatGPT, Gemini, Claude, will learn from your input code, files, pdf,..etc</div>
       </div>
       <div>
         <div text-sm font-medium>Novelty & Ownership</div>
@@ -84,8 +84,8 @@ glowSeed: 205
         <div text-xs opacity-70>It doesn't understand the whole project</div>
       </div>
       <div>
-        <div text-sm font-medium>Creativity effected</div>
-        <div text-xs opacity-70>Ideas flow gets effected causing frustration</div>
+        <div text-sm font-medium>Creativity Lag</div>
+        <div text-xs opacity-70>Ideas flow gets effected causing frustration somtimes</div>
       </div>
     </div>
   </div>
@@ -133,34 +133,93 @@ class: px-35
 glowSeed: 205
 ---
 
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
+---
+
+### The Shadow AI Data Leak Problem No One's Talking About
+<br>
+
+  <img src="/mImages/screenshot_samsung_data_leak.png" alt="sc" width="600" height="400">
+
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 ---
 layout: center
 ---
   # Local LLMs
+
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
+
+---
+clicks: 2
 ---
 
+<!-- # Ollama
 
-## Ollama
+Local LLM on your machine -->
+
+<div class="mt-8 flex flex-col justify-center items-center">
+  <div v-click class="flex items-center gap-6">
+    <div class="flex items-center justify-center">
+      <div>
+        <img src="/mImages/ollama_logo.png" alt="sc" width="100" height="100">
+      </div>
+    </div>
+  </div>
+  <div
+    :class="[ $clicks < 2 ? 'scale-50 opacity-0' : 'scale-100 opacity-100' ]"
+    class="text-center"
+    transition="all duration-500 ease-in-out">
+      <!--  -->
+  </div>
+</div>
+
+<div v-click class="mt-10 text-center">
+  <h3>Ollama</h3>
+  <p class="mt-4 text-xl opacity-70">basically a tool that lets you download, run, and interact with large language models (LLMs) directly on your own computer instead of sending data to cloud services</p>
+</div>
+
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
+
+---
 
 <br>
 <img src="/mImages/ollama_logo.png" alt="Ollama logo" width="70" height="70">
 
 
 <br>
-Ollama is a tool to run LLM models locally 
+How to start with Ollama?
 
 1. Download Ollama
 <br>
 
 2. Select LLM model
-3. MSTY / LM Studio 
 
+3. Run 
 
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 ---
 
-## Models
-
-<br>
+## Open-source LLMs
 
 
 <img src="/mImages/ollama_logo.png" style="display:inline;   vertical-align:middle; margin-right:8px;" width="40"> Llama 3.1 (8B) - best all-round local chat & assistant on typical PCs
@@ -175,6 +234,47 @@ Ollama is a tool to run LLM models locally
 
 - **MiniCPM-V 2.6 (8B)** — best local vision (OCR/image QA)
 
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
+---
+clicks: 2
+---
+
+<!-- # Ollama
+
+Local LLM on your machine -->
+
+<div class="mt-8 flex flex-col justify-center items-center">
+  <div v-click class="flex items-center gap-6">
+    <div class="flex items-center justify-center">
+      <div>
+        <img src="/mImages/ollama_logo.png" alt="sc" width="100" height="100">
+      </div>
+    </div>
+  </div>
+  <br>
+  <div
+    :class="[ $clicks < 2 ? 'scale-50 opacity-0' : 'scale-100 opacity-100' ]"
+    class="text-center"
+    transition="all duration-500 ease-in-out">
+     <img src="/mImages/msty_logo.png" alt="Ollama logo" width="100" height="100">
+      
+  </div>
+</div>
+
+<div v-click class="mt-10 text-center">
+  <h3>MSTY</h3>
+  <p class="mt-4 text-xl opacity-70">MSTY is another tool to run local LLMs and give but with more capabilities</p>
+</div>
+
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 
 ---
 
@@ -183,12 +283,20 @@ Ollama is a tool to run LLM models locally
 <img src="/mImages/msty_logo.png" alt="Ollama logo" width="50" height="50">
 <br>
 
+- Web Access
+- Remote models (Claude, OpenAI, Gemini ,,,etc)
 - Insert Attachments
-- Network access
-- Remote models (claude, OpenAI, Gemini ,,,etc)
-- Personas
+
 - Special prompts
+- Personas
 - Automate tasks 
+
+
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 
 ---
 
@@ -212,6 +320,11 @@ Ollama is a tool to run LLM models locally
     <span text-lg> Vibe code privatly on your machine</span>
   </div>
 
+  <div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+    </div>
+  </div>
 
 ---
 
@@ -219,7 +332,6 @@ Ollama is a tool to run LLM models locally
 
 <br>
 
-> Code prompts 
 
 - Curser rules cheat sheet
 
@@ -228,7 +340,11 @@ Ollama is a tool to run LLM models locally
 - No yapping
 <br>
 
-
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 ---
 layout: center
 ---
@@ -239,7 +355,11 @@ layout: center
 <br>
 <div v-click>Automation!</div>
 
-
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 ---
 
 ## Automation Tools
@@ -248,13 +368,18 @@ layout: center
 <br>
 
 
-<img src="/mImages/msty_logo.png" style="display:inline;   vertical-align:middle; margin-right:8px;" width="70"> MSTY - automate tasks and files (premiume)
+<img src="/mImages/msty_logo.png" style="display:inline;   vertical-align:middle; margin-right:8px;" width="70"> MSTY - Automate tasks and files $
 
 <img src="/mImages/langgraph_logo.png" style="display:inline;   vertical-align:middle; margin-right:8px;" width="70"> Langchain & Langraph - python libraries for RAG actions  
 
- <img src="/mImages/n8n_logo.png" style="display:inline;   vertical-align:middle; margin-right:8px;" width="70"> n8n - open source automation tool 
+ <img src="/mImages/n8n_logo.png" style="display:inline;   vertical-align:middle; margin-right:8px;" width="70"> n8n - drag and drop automation tool 
 
 
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 
 ---
 layout: center
@@ -262,7 +387,11 @@ layout: center
 
 <img src="/mImages/n8n_flow.png" alt="n8n logo" width="700" height="500">
 
-
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 ---
 
 ## Usecases
@@ -271,27 +400,41 @@ layout: center
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
-    <span text-lg>  Product Manager: write clear user story </span></li>
+    <span text-lg>  Developer: less promoting, less copy &paste, less dev time</span></li>
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
-    <span text-lg>  DevOps: Security checks &vaulrnabilities, write better release notes/logs </span></li>
+    <span text-lg>  Product/Business Team: write clear user story based on project BRD (context)</span></li>
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
-    <span text-lg>  Finance: reconciliations, invoice parsing, budget Q&A </span></li>
+    <span text-lg>  DevOps: Make security checks & code vaulrnabilities, write better release notes/logs </span></li>
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
-    <span text-lg>  HR: JD drafting, policy Q&A, screening helpers </span></li>
+    <span text-lg>  Finance: reconciliations, invoice parsing, budget Q&A, chat with charts and sheets </span></li>
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
-    <span text-lg>  Procurement: RFQ drafting, vendor comparison, contract diff</span></li>
+    <span text-lg>  HR: Job discription drafting, policy Q&A, screening helpers </span></li>
+
+<li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
+    <div i-carbon:idea text-yellow-300 text-2xl />
+    <span text-lg>  Procurement: RFQ/RFP drafting, vendor comparison, contract diff</span></li>
 
 <br>
 
+  <div>
+   <p>
+   <h6> *Remember don't be like Samsung </h6>
+   </p>
+  </div>
 
+<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
+  <div w-full flex items-center justify-end gap-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
+  </div>
+</div>
 ---
 layout: center
 ---
@@ -299,7 +442,7 @@ layout: center
 
 <br>
   <p text-xl  italic>
-    <h2> “AI is an enabling layer that can be used to improve everything” </h2>
+    AI is an enabling layer that can be used to improve everything
   </p>
   <br>
 
@@ -314,10 +457,19 @@ layout: center
     <div text="[48px]">
       Thank you
     </div>
+    
+  <div text="[14px]">
+      Abdullah Alamin
+      <br>
+      Mobile Developer/AI
+      <br>
+      Soltution Deliviry
+  </div>
+
   </div>
   <div text-sm text="zinc-300" text-right flex flex-col gap-3 mt-3>
     <div>
-      Slides open sourced at <a href="https://github.com/BaizeAI/talks"><div inline-block mr-1 translate-y-0.8 i-ri:github-fill />github.com/BaizeAI/talks</a>
+      Slides open sourced at <a href="https://github.com/abodamin/talks-slidev/tree/main"><div inline-block mr-1 translate-y-0.8 i-ri:github-fill />https://github.com/abodamin/talks-slidev/tree/main</a>
     </div>
     <div>
       Slides built on top of <a href="https://sli.dev"><div inline-block mr-1 translate-y-0.8 i-logos:slidev />sli.dev</a>
@@ -330,6 +482,10 @@ layout: center
 
 <div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
   <div w-full flex items-center justify-end gap-4>
-    <img src="/KubeCon.svg" h-20 translate-y-4>
+    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
   </div>
 </div>
+
+<!-- 
+
+ -->
