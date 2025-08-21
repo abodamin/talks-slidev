@@ -19,7 +19,7 @@ routerMode: hash
 <div translate-x--14>
 
 <h1>
-  Better Artificial Intelligence 
+  BAI
 </h1>
 
 Abdullah Alamin, Mobile Developer, Solution Delivery
@@ -133,11 +133,7 @@ class: px-35
 glowSeed: 205
 ---
 
-<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
-  <div w-full flex items-center justify-end gap-4>
-    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
-  </div>
-</div>
+
 ---
 
 ### The Shadow AI Data Leak Problem No One's Talking About
@@ -153,13 +149,9 @@ glowSeed: 205
 ---
 layout: center
 ---
+
   # Local LLMs
 
-<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
-  <div w-full flex items-center justify-end gap-4>
-    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
-  </div>
-</div>
 
 ---
 clicks: 2
@@ -190,11 +182,6 @@ Local LLM on your machine -->
   <p class="mt-4 text-xl opacity-70">basically a tool that lets you download, run, and interact with large language models (LLMs) directly on your own computer instead of sending data to cloud services</p>
 </div>
 
-<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
-  <div w-full flex items-center justify-end gap-4>
-    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
-  </div>
-</div>
 
 ---
 
@@ -221,6 +208,8 @@ How to start with Ollama?
 
 ## Open-source LLMs
 
+<br>
+<br>
 
 <img src="/mImages/ollama_logo.png" style="display:inline;   vertical-align:middle; margin-right:8px;" width="40"> Llama 3.1 (8B) - best all-round local chat & assistant on typical PCs
 
@@ -239,6 +228,7 @@ How to start with Ollama?
     <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
   </div>
 </div>
+
 ---
 clicks: 2
 ---
@@ -270,11 +260,6 @@ Local LLM on your machine -->
   <p class="mt-4 text-xl opacity-70">MSTY is another tool to run local LLMs and give but with more capabilities</p>
 </div>
 
-<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
-  <div w-full flex items-center justify-end gap-4>
-    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
-  </div>
-</div>
 
 ---
 
@@ -357,11 +342,7 @@ layout: center
 <br>
 <div v-click>Automation!</div>
 
-<div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
-  <div w-full flex items-center justify-end gap-4>
-    <img src="/mImages/tasheer_white_logo.svg" h-13 translate-y-4>
-  </div>
-</div>
+
 ---
 
 ## Automation Tools
@@ -402,7 +383,7 @@ layout: center
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
-    <span text-lg>  Developer: less promoting, less copy &paste, less dev time</span></li>
+    <span text-lg>  Developer: Share full class, DB queries, write comments, enhance performance</span></li>
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
@@ -414,7 +395,7 @@ layout: center
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
-    <span text-lg>  Finance: reconciliations, invoice parsing, budget Q&A, chat with charts and sheets </span></li>
+    <span text-lg>  Finance: Reconciliations, invoice parsing, budget Q&A, chat with charts and sheets </span></li>
 
 <li v-click class="insight-banner flex items-center gap-3 rounded-lg px-6 py-3">
     <div i-carbon:idea text-yellow-300 text-2xl />
@@ -426,10 +407,10 @@ layout: center
 
 <br>
 
-  <div>
-   <p>
+  <div v-click>
+   
    <h6> *Remember don't be like Samsung </h6>
-   </p>
+   
   </div>
 
 <div w-full absolute bottom-0 left-0 flex items-center transform="translate-x--10 translate-y--10">
@@ -449,6 +430,18 @@ layout: center
   <br>
 
 <footer mt-3 op-70>— Jeff Bezos</footer>
+
+
+---
+layout: center
+---
+<div flex items-center >
+    <div i-carbon:warning-alt text-amber-300 text-sm mr-2 />
+    <div font-semibold>
+      <h3>DISCLAMER LOCAL LLMs DOES NOT REPLACE CLOUDE LLMs</h3>
+    </div>
+  </div>
+
 
 
 ---
@@ -488,13 +481,13 @@ clicks: 9
       Thank you
     </div>
     
-  <div text="[14px]">
+  <!-- <div text="[14px]">
       Abdullah Alamin
       <br>
       Mobile Developer
       <br>
       Soltution Deliviry
-  </div>
+  </div> -->
 
   </div>
   <div text-sm text="zinc-300" text-right flex flex-col gap-3 mt-3>
